@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MizanLawFirm" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/navy_primary</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+        <item name="android:windowBackground">@color/background_light</item>
+    </style>
+
+    <style name="Theme.MizanLawFirm.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/navy_deep</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_scales_of_justice</item>
+        <item name="postSplashScreenTheme">@style/Theme.MizanLawFirm</item>
+    </style>
+
+    <style name="Theme.MizanLawFirm.Alarm" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/navy_deep</item>
+        <item name="android:statusBarColor">@color/navy_deep</item>
+        <item name="android:navigationBarColor">@color/navy_deep</item>
+    </style>
+</resources>

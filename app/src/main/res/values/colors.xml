@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_primary">#1A237E</color>
+    <color name="navy_deep">#0F164B</color>
+    <color name="navy_container">#E8EAF6</color>
+    <color name="gold_muted">#C5A059</color>
+    <color name="gold_light">#E2C27D</color>
+    <color name="background_light">#F8F9FA</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="background_dark">#0B1026</color>
+    <color name="surface_dark">#121936</color>
+    <color name="text_primary_light">#0F172A</color>
+    <color name="text_secondary_light">#475569</color>
+    <color name="status_success">#16A34A</color>
+    <color name="status_warning">#D97706</color>
+    <color name="status_danger">#DC2626</color>
+</resources>

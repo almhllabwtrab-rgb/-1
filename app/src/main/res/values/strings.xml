@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الميزان للمحاماة</string>
+    <string name="firm_subtitle">إدارة القضايا والجلسات والأتعاب</string>
+    <string name="biometric_title">قفل الخصوصية القضائية</string>
+    <string name="biometric_subtitle">تحقق ببصمة الإصبع لفتح ملفات الموكلين السرية</string>
+    <string name="biometric_cancel">إلغاء</string>
+
+    <!-- قنوات الإشعارات والمنبه -->
+    <string name="alarm_channel_id">mizan_session_alarm_channel</string>
+    <string name="alarm_channel_name">منبه الجلسات القضائية العاجل</string>
+    <string name="alarm_channel_desc">تنبيهات بملء الشاشة قبل موعد الجلسة بيوم واحد</string>
+    <string name="deadline_channel_id">mizan_deadline_channel</string>
+    <string name="deadline_channel_name">تنبيهات المواعيد والمدد الإجرائية</string>
+
+    <!-- أزرار وإجراءات -->
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_cases">القضايا</string>
+    <string name="nav_deadlines">المواعيد</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="what_happened_label">ما تم في الجلسة</string>
+    <string name="required_next_label">المطلوب للجلسة القادمة</string>
+    <string name="alarm_dismiss">تأكيد الاستعداد وإيقاف التنبيه</string>
+    <string name="alarm_snooze">تأجيل 15 دقيقة</string>
+</resources>
